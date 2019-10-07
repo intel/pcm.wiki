@@ -4,5 +4,5 @@ pcm.x -nc
 
 pcm-memory.x -pmm -columns=4
 
-![pcm.x output](https://raw.githubusercontent.com/wiki/opcm/pcm/pcm-memory.x.jpg)
+![pcm.x output](https://raw.githubusercontent.com/wiki/opcm/pcm/pcm-memory.x.JPG)
 
