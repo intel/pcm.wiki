@@ -5,3 +5,6 @@ pcm-memory.x -pmm -columns=4
 
 ![pcm.x output](https://raw.githubusercontent.com/wiki/opcm/pcm/pcm-memory.x.JPG)
 
+grafana dashboard with pcm-sensor-server running on AWS virtualized instance:
+
+![pcm-sensor-server running on AWS virtualized instance](https://raw.githubusercontent.com/wiki/opcm/pcm/virtualized-aws-pcm-sensor-server.png)
